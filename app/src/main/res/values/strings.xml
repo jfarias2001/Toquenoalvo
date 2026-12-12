@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Toque no Alvo</string>
+    <string name="subtitulo">Teste seus reflexos em 30 segundos</string>
+    <string name="apelido">Seu apelido</string>
+    <string name="apelido_obrigatorio">Digite um apelido para jogar.</string>
+    <string name="recorde_local">Recorde local</string>
+    <string name="partidas_jogadas">Partidas jogadas</string>
+    <string name="jogar">Jogar</string>
+    <string name="historico">Histórico de Jogadas</string>
+    <string name="historico_curto">Histórico</string>
+    <string name="como_jogar_titulo">Como jogar</string>
+    <string name="regras">• A partida dura 30 segundos.\n• Toque na casa com o alvo para ganhar 10 pontos.\n• A cada acerto o alvo muda de lugar.\n• Tocar numa casa vazia conta como erro, mas não tira pontos.\n• Nos últimos 5 segundos o relógio fica vermelho: acelere!</string>
+    <string name="entendi">Entendi</string>
+    <string name="pontos">%1$d pts</string>
+    <string name="numero">%1$d</string>
+    <string name="pontuacao">Pontos</string>
+    <string name="tempo">Tempo</string>
+    <string name="erros">Erros</string>
+    <string name="jogador">Jogador</string>
+    <string name="segundos">%1$d s</string>
+    <string name="como_jogar">Toque no alvo para ganhar 10 pontos.</string>
+    <string name="casa">Casa %1$d</string>
+    <string name="casa_alvo">Alvo na casa %1$d</string>
+    <string name="partida_encerrada">Partida encerrada</string>
+    <string name="novo_recorde">Novo recorde!</string>
+    <plurals name="pontuacao_final">
+        <item quantity="one">Você marcou %1$d ponto.</item>
+        <item quantity="other">Você marcou %1$d pontos.</item>
+    </plurals>
+    <string name="estatisticas">Acertos: %1$d  ·  Erros: %2$d  ·  Precisão: %3$d%%</string>
+    <string name="jogar_novamente">Jogar novamente</string>
+    <string name="voltar_inicio">Voltar ao início</string>
+    <string name="voltar">Voltar</string>
+    <string name="atualizar">Atualizar</string>
+    <string name="recentes">Últimas 10</string>
+    <string name="top">Top 10</string>
+    <string name="colocacao">%1$dº lugar</string>
+    <string name="carregando">Carregando partidas…</string>
+    <string name="historico_vazio">Nenhuma partida registrada.</string>
+    <string name="falha_consulta">Não foi possível consultar o histórico.</string>
+    <string name="falha_envio">Não foi possível registrar a partida no servidor.</string>
+</resources>

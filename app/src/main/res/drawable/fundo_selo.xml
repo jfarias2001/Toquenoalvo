@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Selo arredondado usado para a pontuação no histórico. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/painel_elevado" />
+    <corners android:radius="14dp" />
+</shape>

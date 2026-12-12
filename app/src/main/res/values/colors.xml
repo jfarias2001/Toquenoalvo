@@ -1,0 +1,15 @@
+<resources>
+    <!-- Paleta escura: azul-marinho com destaque laranja e turquesa. -->
+    <color name="fundo">#0F1222</color>
+    <color name="painel">#1B2036</color>
+    <color name="painel_elevado">#262C4A</color>
+    <color name="texto">#EEF0FA</color>
+    <color name="texto_secundario">#9AA2C3</color>
+    <color name="primaria">#FF8A3D</color>
+    <color name="sobre_primaria">#1C1208</color>
+    <color name="acento">#4FD1C5</color>
+    <color name="borda">#363E63</color>
+    <color name="erro">#FF5C6C</color>
+    <color name="destaque">#33290F</color>
+    <color name="dourado">#FFC857</color>
+</resources>
